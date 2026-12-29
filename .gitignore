@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+site/content/
+site/lessons/
+site/interviews/
+phases/**/traces/
+phases/**/runs/
+*.egg-info/
